@@ -7,5 +7,5 @@ o=open('/output/'+f[:-2]+'out','w')
 for n in t:
  d=[]
  for _ in range(n):
-  x=next(t);i=b(d,x);d[i:i+1]=[x]
+  x=next(t);i=b(d,x);d[i:i+1]=x,
  o.write(str(len(d))+'\n')
